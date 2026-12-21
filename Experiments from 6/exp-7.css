@@ -24,11 +24,9 @@ header span{
     text-decoration: none;
     color: purple;
 }
-
 .nav2 {
     margin-top: 8px;
 }
-
 .nav2 a {
     display: inline-block;
     background-color: lightgreen;
