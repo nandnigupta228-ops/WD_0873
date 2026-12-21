@@ -44,27 +44,22 @@ header h1 {
     object-fit: cover;
     border: 1px solid #ddd;
 }
-
 .product-card h3 {
     font-size: 16px;
     margin: 8px 0 5px;
 }
-
 .product-card p {
     font-size: 12px;
     color: #666;
     margin-bottom: 8px;
 }
-
 .price {
     margin-bottom: 10px;
 }
-
 .price span {
     color: #087443;
     font-weight: bold;
 }
-
 .price del {
     color: gray;
     font-size: 12px;
