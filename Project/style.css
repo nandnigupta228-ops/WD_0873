@@ -1,5 +1,5 @@
 
-/* GENERAL STYLING */
+/* ===== RESET ===== */
 * {
     margin: 0;
     padding: 0;
@@ -13,10 +13,10 @@ body {
     line-height: 1.6;
 }
 
-/* HEADER */
+/* ===== HEADER ===== */
 header {
     background-color: #000;
-    padding: 20px 8%;
+    padding: 20px 6%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -25,8 +25,8 @@ header {
 }
 
 header h1 {
-    font-size: 32px;
     color: #ff6b35;
+    font-size: 32px;
 }
 
 header p {
@@ -34,9 +34,9 @@ header p {
 }
 
 nav ul {
-    list-style: none;
     display: flex;
-    gap: 25px;
+    list-style: none;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
@@ -50,18 +50,19 @@ nav a:hover {
     color: #ff6b35;
 }
 
-/* MAIN SECTIONS */
+/* ===== MAIN SECTIONS ===== */
 main > section {
-    padding: 50px 8%;
+    padding: 45px 6%;
 }
 
 h2 {
+    color: #ff6b35;
     font-size: 28px;
     margin-bottom: 15px;
 }
 
 h3 {
-    margin: 12px 0;
+    margin: 15px 0;
 }
 
 p {
@@ -69,41 +70,81 @@ p {
     margin-bottom: 12px;
 }
 
-/* HERO SECTION */
+/* ===== CATALOGUE / FILTER SECTION ===== */
 main > section:first-child {
     background-color: #202020;
-    padding: 80px 8%;
 }
 
-main > section:first-child h2 {
-    font-size: 40px;
-    color: #ff6b35;
+main > section:first-child ul {
+    list-style: none;
+    margin: 15px 0;
 }
 
-main > section:first-child a {
-    display: inline-block;
+main > section:first-child li {
+    margin: 10px 0;
+}
+
+input[type="checkbox"] {
+    accent-color: #ff6b35;
+    margin-left: 10px;
+}
+
+input[type="number"],
+select {
+    padding: 10px;
+    background-color: #111;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    margin: 8px;
+}
+
+button {
     background-color: #ff6b35;
     color: white;
-    padding: 12px 25px;
-    margin: 15px 10px 0 0;
+    border: none;
+    padding: 11px 18px;
     border-radius: 5px;
-    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 5px;
 }
 
-main > section:first-child a:hover {
+button:hover {
     background-color: white;
     color: black;
 }
 
-/* PRODUCT SECTION */
+/* ===== HERO SECTION ===== */
 main > section:nth-of-type(2) {
+    background-color: #191919;
+}
+
+main > section:nth-of-type(2) a {
+    display: inline-block;
+    background-color: #ff6b35;
+    color: white;
+    padding: 11px 22px;
+    margin: 12px 8px 0 0;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+main > section:nth-of-type(2) a:hover {
+    background-color: white;
+    color: black;
+}
+
+/* ===== PRODUCT SECTION ===== */
+main > section:nth-of-type(3) {
     background-color: #111;
 }
 
-main > section:nth-of-type(2) article {
+/* Product cards */
+main > section:nth-of-type(3) article {
     display: inline-block;
     vertical-align: top;
-    width: 31%;
+    width: 30%;
     margin: 1%;
     padding: 15px;
     background-color: #222;
@@ -111,8 +152,8 @@ main > section:nth-of-type(2) article {
     transition: 0.3s;
 }
 
-main > section:nth-of-type(2) article:hover {
-    transform: translateY(-8px);
+main > section:nth-of-type(3) article:hover {
+    transform: translateY(-6px);
     box-shadow: 0 5px 20px #ff6b3540;
 }
 
@@ -143,7 +184,7 @@ article strong {
 
 article strike {
     color: #888;
-    margin-left: 8px;
+    margin-left: 5px;
 }
 
 article mark {
@@ -159,93 +200,50 @@ article a {
     margin-right: 10px;
 }
 
-button {
-    background-color: #ff6b35;
-    color: white;
-    border: none;
-    padding: 10px 15px;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background-color: white;
-    color: black;
-}
-
-/* TABLE */
-table {
-    width: 100%;
-    margin: 25px 0;
-    border-collapse: collapse;
-    background-color: #222;
-}
-
-th, td {
-    border: 1px solid #555;
-    padding: 14px;
-    text-align: center;
-}
-
-th {
-    background-color: #ff6b35;
-    color: white;
-}
-
-td {
-    color: #ddd;
-}
-
-tr:hover {
-    background-color: #333;
-}
-
-/* WHY THREADCO */
-main > section:nth-of-type(4) ul {
-    padding-left: 25px;
-}
-
-main > section:nth-of-type(4) li {
-    margin: 10px 0;
-    color: #ddd;
-}
-
-dt {
-    color: #ff6b35;
-    font-weight: bold;
-    margin-top: 15px;
-}
-
-dd {
-    color: #ccc;
-    margin-left: 20px;
-}
-
-/* EMAIL SUBSCRIPTION */
-main > section:last-of-type form {
-    margin-top: 20px;
-}
-
+/* ===== EMAIL SUBSCRIPTION ===== */
 input[type="email"] {
     padding: 12px;
     width: 280px;
     max-width: 100%;
+    background-color: #111;
+    color: white;
     border: 1px solid #555;
     border-radius: 5px;
-    background-color: #222;
-    color: white;
 }
 
 input:focus {
     outline: 2px solid #ff6b35;
 }
 
-/* FOOTER */
+/* ===== COMPARISON TABLE ===== */
+main > table {
+    width: 88%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: #222;
+}
+
+main > table td {
+    border: 1px solid #555;
+    padding: 15px;
+    text-align: center;
+    color: #ddd;
+}
+
+main > table tr:nth-child(2) {
+    background-color: #ff6b35;
+    font-weight: bold;
+}
+
+main > table tr:hover {
+    background-color: #333;
+}
+
+/* ===== FOOTER ===== */
 footer {
     background-color: #000;
     text-align: center;
-    padding: 30px 8%;
+    padding: 30px 6%;
     border-top: 2px solid #ff6b35;
 }
 
@@ -262,8 +260,8 @@ footer nav a:hover {
     color: #ff6b35;
 }
 
-/* RESPONSIVE DESIGN */
-@media (max-width: 768px) {
+/* ===== TABLET RESPONSIVE ===== */
+@media screen and (max-width: 768px) {
 
     header {
         flex-direction: column;
@@ -272,64 +270,72 @@ footer nav a:hover {
 
     nav ul {
         justify-content: center;
-        gap: 15px;
     }
 
     main > section {
         padding: 35px 5%;
     }
 
-    main > section:first-child h2 {
-        font-size: 30px;
-    }
-
-    main > section:nth-of-type(2) article {
+    main > section:nth-of-type(3) article {
         width: 46%;
-        margin: 1%;
     }
 
     article img {
-        height: 250px;
+        height: 260px;
     }
 
-    table {
-        font-size: 13px;
+    h2 {
+        font-size: 25px;
     }
 
-    th, td {
+    main > table {
+        width: 95%;
+    }
+
+    main > table td {
         padding: 8px;
+        font-size: 13px;
     }
 }
 
-@media (max-width: 480px) {
+/* ===== MOBILE RESPONSIVE ===== */
+@media screen and (max-width: 480px) {
 
-    main > section:nth-of-type(2) article {
-        width: 100%;
-        margin: 12px 0;
-    }
-
-    article img {
-        height: 350px;
+    header {
+        padding: 20px 4%;
     }
 
     nav ul {
-        gap: 10px;
+        gap: 12px;
     }
 
     nav a {
         font-size: 13px;
     }
 
-    table {
-        font-size: 11px;
+    main > section {
+        padding: 30px 5%;
     }
 
-    th, td {
-        padding: 5px;
+    main > section:nth-of-type(3) article {
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    article img {
+        height: 320px;
     }
 
     input[type="email"] {
         width: 100%;
         margin-bottom: 10px;
+    }
+
+    main > table {
+        font-size: 11px;
+    }
+
+    main > table td {
+        padding: 6px;
     }
 }
