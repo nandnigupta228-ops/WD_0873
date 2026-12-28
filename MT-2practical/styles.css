@@ -13,7 +13,6 @@ body {
     min-height: 100vh;
     padding: 20px;
 }
-
 .container {
     background-color: white;
     width: 100%;
@@ -22,25 +21,21 @@ body {
     border-radius: 15px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
-
 h1 {
     text-align: center;
     color: #333;
     margin-bottom: 30px;
     font-size: 28px;
 }
-
 .form-group {
     margin-bottom: 22px;
 }
-
 label {
     display: block;
     font-weight: bold;
     font-size: 18px;
     margin-bottom: 10px;
 }
-
 input[type="text"],
 input[type="email"],
 input[type="password"],
@@ -52,17 +47,14 @@ select {
     outline: none;
     font-size: 15px;
 }
-
 input:focus, select:focus {
     border-bottom: 2px solid #745078;
 }
-
 .gender {
     display: flex;
     gap: 25px;
     align-items: center;
 }
-
 .gender label {
     display: inline;
     font-size: 16px;
