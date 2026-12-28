@@ -89,7 +89,6 @@ button {
     border: none;
     border-radius: 5px;
     font-size: 17px;
-    cursor: pointer;
 }
 button:hover {
     background-color: #56385c;
